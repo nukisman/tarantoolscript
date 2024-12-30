@@ -24,7 +24,7 @@
     "build": "tstl",
     "lint": "eslint -f unix \"src/**/*.{ts,tsx}\"",
     "lint-and-fix": "eslint --fix -f unix \"src/**/*.{ts,tsx}\"",
-    "test": "npm run build && cd ./build && .rocks/bin/luatest"
+    "test": "npm run build && .rocks/bin/luatest"
   },
   "files": [
     "src/**/*.d.ts"
