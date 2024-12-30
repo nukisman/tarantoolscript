@@ -1,4 +1,4 @@
-import { ConfigBasic } from 'builtin/box/cfg';
+import { ConfigBasic } from '../../builtin/box/cfg';
 
 export interface ServerObjectOptions {
   /**

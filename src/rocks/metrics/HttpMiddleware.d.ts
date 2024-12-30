@@ -1,4 +1,4 @@
-import { HttpRequest, HttpResponse } from 'rocks/http.server';
+import { HttpRequest, HttpResponse } from '../http.server';
 import { HistogramObject } from './HistogramObject';
 import { SummaryObject } from './SummaryObject';
 
