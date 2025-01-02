@@ -284,4 +284,20 @@ export interface SpaceObject {
   is_local: boolean;
 
   name: string;
+
+  stat(): SpaceStat;
+}
+
+export type SpaceStat = {
+  tuple: {
+    memtx: SpaceStatInfo
+    malloc: SpaceStatInfo
+  }
+}
+
+export type SpaceStatInfo = {
+  waste_size: number
+  data_size: number
+  header_size: number
+  field_map_size: number
 }
