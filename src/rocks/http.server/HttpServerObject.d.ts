@@ -7,6 +7,9 @@ export interface HttpServerObject {
 
   stop(): void;
 
+  host: string;
+  port: number;
+
   /**
    * Automatically route requests between different handlers, depending on the request path.
    * The routing API is inspired by [Mojolicious](https://docs.mojolicious.org/Mojolicious/Guides/Routing) API.
