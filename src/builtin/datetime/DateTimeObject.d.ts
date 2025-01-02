@@ -41,4 +41,13 @@ export interface DateTimeObject extends DateTimeTable {
    * - adjust - Defines how to round days in a month after an arithmetic operation. Possible values: `none`, `last`, `excess`. Defaults to `none`.
    */
   sub(input: Partial<Omit<IntervalObject, 'adjust'>> & { adjust?: string | number }, opts?: { adjust?: 'none' | 'last' | 'excess' }): DateTimeObject;
+
+  /** Datetime - Datetime = Interval
+   *
+   * TS: const diffInterval = datetimeB.minus(datetimeA);
+   * Lua: local diffInterval = datetimeB - datetimeA;
+   *
+   * @see https://www.tarantool.io/en/doc/latest/reference/reference_lua/datetime/#datetime-and-interval-arithmetic
+   */
+  minus: LuaSubtractionMethod<DateTimeObject, IntervalObject>;
 }
